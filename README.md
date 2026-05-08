@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Fernando Mercado
 
-<!--
-**Fernando-a19/Fernando-a19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingeniero en Mecatrónica | Analista de Datos | Experiencia Industrial**
 
-Here are some ideas to get you started:
+Combino análisis de datos con experiencia en mantenimiento industrial, automatización y optimización de procesos.  
+Trabajo con Python, SQL, Power BI y Streamlit para transformar datos operativos en decisiones reales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Tecnologías
+- Python, SQL  
+- Pandas, NumPy, SciPy  
+- Power BI, Tableau  
+- Streamlit  
+- Mantenimiento industrial, sensores, PLC, hidráulica, neumática  
+
+---
+
+## 📌 En qué estoy trabajando
+- Construyendo mi portafolio profesional  
+- Organizando mis proyectos de análisis de datos  
+- Aprendiendo Git y buenas prácticas de desarrollo  
+
+---
+
+## 📫 Contacto
+LinkedIn: www.linkedin.com/in/fernando-mercado-445974406
+Cuando crees el repo, lo pegas ahí.
+
