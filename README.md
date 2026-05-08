@@ -1,29 +1,13 @@
-# 👋 Fernando Mercado
+## 🧠 Sobre mí
+Ingeniero en Mecatrónica con certificación en Análisis de Datos.  
+Combino experiencia industrial (mantenimiento, diagnóstico, PLC, sensores) con análisis de datos (Python, SQL, Power BI) para mejorar procesos, reducir fallas y apoyar la toma de decisiones.
 
-**Ingeniero en Mecatrónica | Analista de Datos | Experiencia Industrial**
+## 🛠️ Tecnologías
+**Análisis de Datos:** Python | SQL | Excel | Pandas | NumPy | SciPy | EDA | Estadística | ML básico  
+**Visualización:** Power BI | Tableau | Dashboards  
+**Ingeniería:** Mantenimiento preventivo/correctivo | PLC | Sensores | Hidráulica | Neumática | Robótica  
 
-Combino análisis de datos con experiencia en mantenimiento industrial, automatización y optimización de procesos.  
-Trabajo con Python, SQL, Power BI y Streamlit para transformar datos operativos en decisiones reales.
-
----
-
-## 🔧 Tecnologías
-- Python, SQL  
-- Pandas, NumPy, SciPy  
-- Power BI, Tableau  
-- Streamlit  
-- Mantenimiento industrial, sensores, PLC, hidráulica, neumática  
-
----
-
-## 📌 En qué estoy trabajando
-- Construyendo mi portafolio profesional  
-- Organizando mis proyectos de análisis de datos  
-- Aprendiendo Git y buenas prácticas de desarrollo  
-
----
-
-## 📫 Contacto
-LinkedIn: www.linkedin.com/in/fernando-mercado-445974406
-Cuando crees el repo, lo pegas ahí.
+## 🎓 Formación
+- Ingeniería en Mecatrónica – Universidad Tecnológica de Aguascalientes  
+- Certificación en Análisis de Datos – TripleTen  
 
