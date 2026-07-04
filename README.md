@@ -1,6 +1,5 @@
 ## 🧠 Sobre mí
-Ingeniero en Mecatrónica con certificación en Análisis de Datos.  
-Combino experiencia industrial (mantenimiento, diagnóstico, PLC, sensores) con análisis de datos (Python, SQL, Power BI) para mejorar procesos, reducir fallas y apoyar la toma de decisiones.
+Soy Ingeniero en Mecatrónica con certificación en Análisis de Datos. Me motiva transformar datos operativos en información útil para mejorar procesos y apoyar la toma de decisiones. Tengo experiencia en análisis de fallas y causa raíz, y me especializo en limpieza de datos, análisis exploratorio (EDA) y storytelling para aportar claridad y estructura en entornos técnicos. Disfruto convertir información compleja en insights claros que permitan a los equipos actuar con mayor precisión y mejorar resultados.
 
 ## 🛠️ Tecnologías
 **Análisis de Datos:** Python | SQL | Excel | Pandas | NumPy | SciPy | EDA | Estadística | ML básico  
