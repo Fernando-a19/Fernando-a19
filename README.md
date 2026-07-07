@@ -5,7 +5,7 @@ Me especializo en limpieza y preparación de datos, análisis exploratorio (EDA)
 
 Estoy interesado en oportunidades como Data Analyst o Business Analyst, así como en conectar con profesionales del área para compartir conocimientos y seguir creciendo profesionalmente.
 
-## MD Que hago
+##  Como lo hago 
 
 | Área | Lo que hago | Herramientas | Fortalezas | Enfoque | Objetivo |
 | --- | --- | --- | --- | --- | --- |
