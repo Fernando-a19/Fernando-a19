@@ -5,6 +5,13 @@ Me especializo en limpieza y preparación de datos, análisis exploratorio (EDA)
 
 Estoy interesado en oportunidades como Data Analyst o Business Analyst, así como en conectar con profesionales del área para compartir conocimientos y seguir creciendo profesionalmente.
 
+| Área | Lo que hago | Herramientas | Fortalezas | Enfoque | Objetivo |
+| --- | --- | --- | --- | --- | --- |
+| 📊 Análisis | EDA, limpieza y transformación de datos, insights accionables | (Power BI, Excel, SQL, Python, etc.) | Diagnóstico de causa raíz; mejora de procesos; pensamiento estructurado | Limpieza y transformación; análisis descriptivo y exploratorio | Optimizar tiempo, costos y calidad |
+| 📈 Visualización | Dashboards y storytelling para decisión | (Power BI, Excel, Tableau) | Comunicación clara; enfoque a negocio | Visualización; KPIs accionables | Acelerar decisiones |
+| ⚙️ Automatización | Reportes recurrentes y mejoras de proceso | (Python, SQL, Excel) | Mejora continua; estandarización | Automatización de reportes | Reducir trabajo manual |
+|  |  |  |  |  |  |
+
 ## 🛠️ Tecnologías
 **Análisis de Datos:** Python | SQL | Excel | Pandas | NumPy | SciPy | EDA | Estadística | ML básico  
 **Visualización:** Power BI | Tableau | Dashboards  
